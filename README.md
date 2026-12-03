@@ -2,7 +2,7 @@
 
 > *Every late delivery has a story. This project reads it from the data.*
 
-An exploratory data analysis (EDA) of **delivery-fleet operations**, built for the *Applied Machine Learning* course (Task 02). Using a dataset of 100 delivery trips, the notebook asks one practical question:
+An exploratory data analysis (EDA) of **delivery-fleet operations**, built for the *Applied Machine Learning* course. Using a dataset of 100 delivery trips, the notebook asks one practical question:
 
 **Which factors (distance, traffic, stops, weather, vehicle, or driver) actually determine how long a delivery takes and how much fuel it burns?**
 
