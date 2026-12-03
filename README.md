@@ -42,8 +42,6 @@ The work covers:
 | `Fuel Efficiency` | float | Fuel efficiency of the trip |
 | `Time Taken` | float | Total delivery time (the outcome of interest) |
 
-> ⚠️ The dataset contains a few missing values (roughly 1 to 6 per column), which is worth handling before any modelling.
-
 ---
 
 ## 🔬 Key Findings
